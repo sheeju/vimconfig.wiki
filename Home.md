@@ -1,8 +1,5 @@
 Welcome to the vimconfig wiki!
 
-<script type="text/javascript" language="javascript" src="//code.jquery.com/jquery-1.11.3.min.js"></script>
-<script type="text/javascript" language="javascript" src="https://cdn.datatables.net/1.10.9/js/jquery.dataTables.min.js"></script>
-
 <table id="example" class="display" cellspacing="0" width="100%">
         <thead>
             <tr>
