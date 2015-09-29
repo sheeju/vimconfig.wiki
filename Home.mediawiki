@@ -1,0 +1,215 @@
+==Complete list (sortable)==
+The consolidated table below allows sorting of the various fields of information in case different comparisons are desirable.  
+{| class="wikitable sortable" width="70%" style="text-align:center; margin: 1em auto 1em auto;" border="2" cellpadding="5" cellspacing="5"
+|+ Top 10 positions from the various lists that comprise this article
+! width=5% | {{abbr|N|Number}}
+! width=42% | Song
+! Artist
+! width=6% | Source
+|-
+| 1 || "[[Like a Rolling Stone]]" || [[Bob Dylan]] || [[500 Greatest Songs of All Time|''RS'']]
+|-
+| 2 || "[[(I Can't Get No) Satisfaction]]" || [[The Rolling Stones]] || [[500 Greatest Songs of All Time|''RS'']]
+|-
+| 3 || "[[Imagine (John Lennon song)|Imagine]]" || [[John Lennon]] || [[500 Greatest Songs of All Time|''RS'']]
+|-
+| 6 || "[[Good Vibrations]]" || [[The Beach Boys]] || [[500 Greatest Songs of All Time|''RS'']]
+|-
+| 7 || "[[Johnny B. Goode]]" || [[Chuck Berry]] || [[500 Greatest Songs of All Time|''RS'']]
+|-
+| 8 || "[[Hey Jude]]" || [[The Beatles]] || [[500 Greatest Songs of All Time|''RS'']]
+|-
+| 1 || "[[One (U2 song)|One]]" || [[U2]] || [[Q magazine|''Qm'']]
+|-
+| 2 || "[[I Say a Little Prayer (Aretha Franklin)|I Say a Little Prayer]]" || [[Aretha Franklin]] || [[Q magazine|''Qm'']]
+|-
+| 5 || "[[In the Ghetto]]" || [[Elvis Presley]] || [[Q magazine|''Qm'']]
+|-
+| 4 || "[[Hotel California (song)|Hotel California]]" || [[Eagles (band)|Eagles]] || ''[[NME]]''
+|-
+| 7 || "[[Yesterday (Beatles song)|Yesterday]]" || [[The Beatles]] || ''[[NME]]''
+|-
+| 8 || "[[One (U2 song)|One]]" || [[U2]] || ''[[NME]]''
+|-
+| 9 || "[[Imagine (John Lennon song)|Imagine]]" || [[John Lennon]] || ''[[NME]]''
+|-
+| 1 || "[[Amazing Grace]]" || [[John Newton]] || [[Christian music|''Cmu'']]
+|-
+| 2 || "[[I Can Only Imagine (MercyMe song)|I Can Only Imagine]]" || [[MercyMe]] || [[Christian music|''Cmu'']]
+|-
+| 3 || "[[Made to Worship]]" || [[Chris Tomlin]] || [[Christian music|''Cmu'']]
+|-
+| 4 || "[[Take You Back (song)|Take You Back]]" || [[Jeremy Camp]] || [[Christian music|''Cmu'']]
+|-
+| 5 || "[[East to West (song)|East to West]]" || [[Casting Crowns]] || [[Christian music|''Cmu'']]
+|-
+| 6 || "[[Give Me Your Eyes]]" || [[Brandon Heath]] || [[Christian music|''Cmu'']]
+|-
+| 7 || "[[El Shaddai (song)|El Shaddai]]" || [[Amy Grant]] || [[Christian music|''Cmu'']]
+|-
+| 8 || "[[My Deliverer (Rich Mullins song)|My Deliverer]]" || [[Rich Mullins]] || [[Christian music|''Cmu'']]
+|-
+| 9 || "[[He Reigns]]" || [[Newsboys]] || [[Christian music|''Cmu'']]
+|-
+| 10 || "[[From the Inside Out (Hillsong song)|From The Inside Out]]" || [[Hillsong Church|Hillsong]] || [[Christian music|''Cmu'']]
+|-
+| 1 || "[[Sgt. Pepper's Lonely Hearts Club Band (song)|Sgt. Pepper's Lonely Hearts Club Band]]" (Reprise)/"[[A Day in the Life]]" || [[The Beatles]] || [[Classic rock|''CLr'']]
+|-
+| 2 || "[[Stairway to Heaven]]" || [[Led Zeppelin]] || [[Classic rock|''CLr'']]
+|-
+| 8 || "[[Come Together]]" || [[The Beatles]] || [[Classic rock|''CLr'']]|-
+|-
+| 1 || "[[Stand by Your Man]]" || [[Tammy Wynette]] || [[Country Music Television|''CMT'']]
+|-
+| 2 || "[[He Stopped Loving Her Today]]" || [[George Jones]] || [[Country Music Television|''CMT'']]
+|-
+| 3 || "[[Crazy (Patsy Cline)|Crazy]]" || [[Patsy Cline]] || [[Country Music Television|''CMT'']]
+|-
+| 4 || "[[Ring of Fire (song)|Ring of Fire]]" || [[Johnny Cash]] || [[Country Music Television|''CMT'']]
+|-
+| 5 || "[[Your Cheatin' Heart]]" || [[Hank Williams]] || [[Country Music Television|''CMT'']]
+|-
+| 6 || "[[Friends in Low Places]]" || [[Garth Brooks]] || [[Country Music Television|''CMT'']]
+|-
+| 7 || "[[I Fall to Pieces]]" || [[Patsy Cline]] || [[Country Music Television|''CMT'']]
+|-
+| 8 || "[[Galveston (song)|Galveston]]" || [[Glen Campbell]] || [[Country Music Television|''CMT'']]
+|-
+| 9 || "[[Behind Closed Doors (Charlie Rich song)|Behind Closed Doors]]" || [[Charlie Rich]] || [[Country Music Television|''CMT'']]
+|-
+| 10 || "[[Mammas Don't Let Your Babies Grow Up to Be Cowboys]]" || [[Waylon Jennings]] & [[Willie Nelson]] || [[Country Music Television|''CMT'']]
+|-
+| 1 || "[[Cruise (song)|Cruise]]" || [[Florida Georgia Line]] || [[Folk Alley|''FA'']]
+|-
+| 2 || "[[Blowin' in the Wind]]" || [[Bob Dylan]] || [[Folk Alley|''FA'']]
+|-
+| 4 || "[[If I Had a Hammer]]" || [[Pete Seeger]] || [[Folk Alley|''FA'']]
+|-
+| 5 || "[[Where Have All the Flowers Gone?]]" || [[The Kingston Trio]] || [[Folk Alley|''FA'']]
+|-
+| 6 || "[[Early Morning Rain]]" || [[Gordon Lightfoot]] || [[Folk Alley|''FA'']]
+|-
+| 2 || "[[Back in Black]]" || [[AC/DC]] || [[VH1|''HR'']]
+|-
+| 3 || "[[Whole Lotta Love]]" || [[Led Zeppelin]] || [[VH1|''HR'']]
+|-
+| 4 || "[[Paranoid (Black Sabbath song)|Paranoid]]" || [[Black Sabbath]] || [[VH1|''HR'']]
+|-
+| 4 || "[[Iron Man (song)|Iron Man]]" || [[Black Sabbath]] || [[Gibson|''GBS'']]
+|-
+| 1 || "[[Over the Rainbow]]" || [[Judy Garland]] || [[RIAA|''SoC'']]
+|-
+| 2 || "[[White Christmas (song)|White Christmas]]" || [[Bing Crosby]] || [[RIAA|''SoC'']]
+|-
+| 3 || "[[This Land Is Your Land]]" || [[Woody Guthrie]] || [[RIAA|''SoC'']]
+|-
+| 5 || "[[American Pie (song)|American Pie]]" || [[Don McLean]] || [[RIAA|''SoC'']]
+|-
+| 6 || "[[Boogie Woogie Bugle Boy]]" || [[The Andrews Sisters]] || [[RIAA|''SoC'']]
+|-
+| 7 || ''[[West Side Story (Original Broadway Cast)|West Side Story]]'' (Album) || [[Leonard Bernstein]] and [[Stephen Sondheim]] || [[RIAA|''SoC'']]
+|-
+| 9 || "[[You've Lost That Lovin' Feelin']]" || [[The Righteous Brothers]] || [[RIAA|''SoC'']]
+|-
+| 10 || "[[The Entertainer (rag)|The Entertainer]]" || [[Scott Joplin]] || [[RIAA|''SoC'']]
+|-
+| 1 || "[[You've Lost That Lovin' Feelin']]" || [[The Righteous Brothers]] || [[Broadcast Music, Inc.|''BMI'']]
+|-
+| 2 || "[[Never My Love]]" || [[The Association]] || [[Broadcast Music, Inc.|''BMI'']]
+|-
+| 3 || "[[Yesterday (Beatles song)|Yesterday]]" || [[The Beatles]] || [[Broadcast Music, Inc.|''BMI'']]
+|-
+| 5 || "[[Can't Take My Eyes Off You]]" || [[Frankie Valli]] || [[Broadcast Music, Inc.|''BMI'']]
+|-
+| 6 || "[[(Sittin' On) The Dock of the Bay]]" || [[Otis Redding]] || [[Broadcast Music, Inc.|''BMI'']]
+|-
+| 7 || "[[Mrs. Robinson]]" || [[Simon & Garfunkel]] || [[Broadcast Music, Inc.|''BMI'']]
+|-
+| 8 || "[[Baby I Need Your Loving]]" || [[Johnny Rivers]] || [[Broadcast Music, Inc.|''BMI'']]
+|-
+| 9 || "[[Rhythm of the Rain]]" || [[The Cascades (band)|The Cascades]] || [[Broadcast Music, Inc.|''BMI'']]
+|-
+| 10 || "[[Georgia on My Mind]]" || [[Ray Charles]] || [[Broadcast Music, Inc.|''BMI'']]
+|-
+| 1 || "[[Johnny B. Goode]]" || [[Chuck Berry]] || [[1950s in music|''50s'']]
+|-
+| 2 || "[[Hound Dog (song)|Hound Dog]]" || [[Elvis Presley]] || [[1950s in music|''50s'']]
+|-
+| 3 || "[[Great Balls of Fire]]" || [[Jerry Lee Lewis]] || [[1950s in music|''50s'']]
+|-
+| 4 || "[[Tutti Frutti (song)|Tutti Frutti]]" || [[Little Richard]] || [[1950s in music|''50s'']]
+|-
+| 7 || "[[You Send Me]]" || [[Sam Cooke]] || [[1950s in music|''50s'']]
+|-
+| 8 || "[[Money Honey (Clyde McPhatter and The Drifters song)|Money Honey]]" || [[The Drifters]] || [[1950s in music|''50s'']]
+|-
+| 9 || "[[Your Cheatin' Heart]]" || [[Hank Williams]] || [[1950s in music|''50s'']]
+|-
+| 10 || "[[Peggy Sue (song)|Peggy Sue]]" || [[Buddy Holly]] || [[1950s in music|''50s'']]
+|-
+| 1 || "[[Strawberry Fields Forever]]" || [[The Beatles]] || [[1960s in music|''60s'']]
+|-
+| 2 || "[[Like a Rolling Stone]]" || [[Bob Dylan]] || [[1960s in music|''60s'']]
+|-
+| 6 || "[[Whole Lotta Love]]" || [[Led Zeppelin]] || [[1960s in music|''60s'']]
+|-
+| 9 || "[[My Generation]]" || [[The Who]] || [[1960s in music|''60s'']]
+|-
+| 10 || "[[Light My Fire]]" || [[The Doors]] || [[1960s in music|''60s'']]
+|-
+| 7 || "[[Superstition (song)|Superstition]]" || [[Stevie Wonder]] || [[1970s in music|''70s'']]
+|-
+| 9 || "[[Bridge over Troubled Water (song)|Bridge over Troubled Water]]" || [[Simon & Garfunkel]] || [[1970s in music|''70s'']]
+|-
+| 3 || "[[Crazy in Love (Beyoncé Knowles song)|Crazy In Love]]" || [[Beyoncé Knowles|Beyoncé]] || [[2000s in music|''00s'']]
+|-
+| 1 || "[[Endless Love (song)|Endless Love]]" || [[Diana Ross]] & [[Lionel Richie]] || [[Billboard (magazine)|''Det'']]
+|-
+| 2 || "[[Say Say Say]]" || [[Paul McCartney]] & [[Michael Jackson]] || [[Billboard (magazine)|''Det'']]
+|-
+| 4 || "[[Ebony and Ivory]]" || [[Paul McCartney]] & [[Stevie Wonder]] || [[Billboard (magazine)|''Det'']]
+|-
+| 8 || "[[Baby Boy (Beyoncé Knowles song)|Baby Boy]]" || [[Beyoncé]] & [[Sean Paul]] || [[Billboard (magazine)|''Det'']]
+|-
+| 10 || "[[Don't Go Breaking My Heart]]" || [[Elton John]] & [[Kiki Dee]] || [[Billboard (magazine)|''Det'']]
+|-
+| 1 || "[[Physical (Olivia Newton-John song)|Physical]]" || [[Olivia Newton-John]] || [[Billboard (magazine)|''Sxy'']]
+|-
+| 2 || "[[Tonight's the Night (Gonna Be Alright)]]" || [[Rod Stewart]] || [[Billboard (magazine)|''Sxy'']]
+|-
+| 1 || "[[Stairway to Heaven]]" guitar solo by [[Jimmy Page]] || [[Led Zeppelin]] || [[Guitar solo|''GTs'']]
+|-
+| 2 || "[[Eruption (song)|Eruption]]" guitar solo by [[Eddie Van Halen]] || [[Van Halen]] || [[Guitar solo|''GTs'']]
+|-
+| 3 || "[[Free Bird]]" guitar solo by [[Allen Collins]] and [[Gary Rossington]] || [[Lynyrd Skynyrd]] || [[Guitar solo|''GTs'']]
+|-
+| 4 || "[[Comfortably Numb]]" guitar solo by [[David Gilmour]] || [[Pink Floyd]] || [[Guitar solo|''GTs'']]
+|-
+| 5 || "[[All Along the Watchtower (Hendrix)|All Along the Watchtower]]" guitar solo by [[Jimi Hendrix]] || [[Jimi Hendrix]] || [[Guitar solo|''GTs'']]
+|-
+| 6 || "[[November Rain]]" guitar solo by [[Slash (musician)|Slash]] || [[Guns N' Roses]] || [[Guitar solo|''GTs'']]
+|-
+| 9 || "[[Crazy Train]]" guitar solo by [[Randy Rhoads]] || [[Ozzy Osbourne]] || [[Guitar solo|''GTs'']]
+|-
+| 10 || "[[Crossroads (Eric Clapton cover)|Crossroads]]" guitar solo by [[Eric Clapton]] || [[Eric Clapton]] || [[Guitar solo|''GTs'']]
+|-
+| 1 || "[[Over the Rainbow]]" from [[1939 in film|1939]]'s, ''[[The Wizard of Oz (1939 film)|The Wizard of Oz]]'' || [[Judy Garland]] || [[American Film Institute|''AFI'']]
+|-
+| 2 || "[[As Time Goes By (song)|As Time Goes By]]" from [[1942 in film|1942]]'s ''[[Casablanca (film)|Casablanca]]'' || [[Dooley Wilson]] || [[American Film Institute|''AFI'']]
+|-
+| 3 || "[[Singin' in the Rain (song)|Singin' in the Rain]]" from [[1952 in film|1952]]'s ''[[Singin' in the Rain]]'' || [[Gene Kelly]] || [[American Film Institute|''AFI'']]
+|-
+| 4 || "[[Moon River]]" from [[1961 in film|1961]]'s ''[[Breakfast at Tiffany's (film)|Breakfast at Tiffany's]]'' || [[Audrey Hepburn]] || [[American Film Institute|''AFI'']]
+|-
+| 5 || "[[White Christmas (song)|White Christmas]]" from [[1942 in film|1942]]'s ''[[Holiday Inn (film)|Holiday Inn]]'' || [[Bing Crosby]] || [[American Film Institute|''AFI'']]
+|-
+| 6 || "[[Mrs. Robinson]]" from [[1967 in film|1967]]'s ''[[The Graduate]]'' || [[Simon & Garfunkel]] || [[American Film Institute|''AFI'']]
+|-
+| 7 || "[[When You Wish upon a Star]]" from [[1940 in film|1940]]'s ''[[Pinocchio (1940 film)|Pinocchio]]'' || [[Cliff Edwards]] || [[American Film Institute|''AFI'']]
+|-
+| 8 || "[[The Way We Were (song)|The Way We Were]]" from [[1973 in film|1973]]'s ''[[The Way We Were]]'' || [[Barbra Streisand]] || [[American Film Institute|''AFI'']]
+|-
+| 9 || "[[Stayin' Alive]]" from [[1977 in film|1977]]'s ''[[Saturday Night Fever]]'' || [[Bee Gees]] || [[American Film Institute|''AFI'']]
+|-
+| 10 || "[[The Sound of Music (song)|The Sound of Music]]" from [[1965 in film|1965]]'s ''[[The Sound of Music (film)|The Sound of Music]]'' || [[Julie Andrews]] || [[American Film Institute|''AFI'']]
+|}
